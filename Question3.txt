@@ -1,0 +1,81 @@
+📝 Category 1: Generate / Ask (Basic & Logic)
+write a python code to add two numbers
+
+divide two numbers in c++
+
+what is the difference between int and float?
+
+kya farq hai for aur while loop mein?
+
+python multiple variables in one line
+
+c++ input buffer skip ho raha hai
+
+python mein string aur integer add kyun nahi hote?
+
+do while loop kaise banayein python mein?
+
+array ki length nikalne ka code
+
+swap two numbers without 3rd variable
+
+matrix mein [[0]*3]*3 ka issue
+
+what is 2d matrix?
+
+c++ switch case example
+
+python reverse loop kaise likhein?
+
+c++ passing array to function
+
+🐞 Category 2: Find Bug (Error Checking)
+Inko Debug / Find Bug wale input mein paste karna:
+
+how to write a for loop?
+
+Python
+for i in range(5)
+    print(i)
+Python
+if 5 > 2:
+print("Yes")
+C++
+#include <iostream>
+using namespace std;
+int main() {
+    int x = 10
+    cout << x;
+    return 0;
+}
+C++
+#include <iostream>
+using namespace std;
+int main() {
+    if (true) {
+        cout << "Hello";
+    return 0;
+}
+💡 Category 3: Explain (Code Explanation)
+Inko Explain wale input mein paste karna:
+
+array kya hota hai asaan zaban me samjhao
+
+Python
+def add(a, b):
+    return a + b
+C++
+#include <iostream>
+int main() {
+    int arr[5] = {1,2,3,4,5}; // simple array
+}
+🔥 Category 4: Traps (Idiot-Proofing Test)
+Inko Generate wale button par check karna taa ke pata chale system kitna smart hai:
+
+cout << "Hello World";
+
+C++
+int x = 5;
+if (x = 10) {
+    cout << "Always true";
+}
